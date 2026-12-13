@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S. AI Command Center",
+  "description": "Personal AI Command Center powered by Anant Media Creative with Gemini AI, Live Voice, 3D AI Core, Hand Gesture Control, and Autonomous Agents.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

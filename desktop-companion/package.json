@@ -1,0 +1,14 @@
+{
+  "name": "jarvis-desktop-companion",
+  "version": "1.0.0",
+  "description": "Permission-controlled local Desktop Companion for J.A.R.V.I.S. AI Command Center (Anant Media Creative)",
+  "main": "electron-main.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node companion-server.mjs",
+    "electron": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^35.0.0"
+  }
+}
